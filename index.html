@@ -4,18 +4,19 @@
 <meta charset="UTF-8">
 <title>Subscribe & Watch Live</title>
 <script>
-window.onload = function() {
-    // Open subscription popup in new tab
-    window.open("https://www.youtube.com/@MahaHealthIEC?sub_confirmation=1", "_blank");
-    // After 3 seconds, redirect this tab to the live stream
-    setTimeout(function(){
-        window.location.href = "https://youtube.com/live/3uyt63ZJB0E?feature=share";
-    }, 5000);
-};
+setTimeout(function(){
+    window.location.href = "https://youtube.com/live/3uyt63ZJB0E?feature=share";
+}, 3000); // Redirect to live after 3 seconds
 </script>
 </head>
 <body style="font-family:Arial, sans-serif; text-align:center; padding-top:50px;">
-    <h2>Opening Subscribe Page...</h2>
-    <p>Please click "Subscribe", then your live stream will start automatically.</p>
+    <h2>Subscribe to MahaHealthIEC</h2>
+    <p>Please click the button below, then you will be taken to the live stream.</p>
+    <p>
+        <a href="https://www.youtube.com/@MahaHealthIEC?sub_confirmation=1"
+           style="display:inline-block;padding:15px 25px;background-color:#cc0000;color:white;text-decoration:none;font-size:18px;border-radius:5px;">
+           📌 Subscribe Now
+        </a>
+    </p>
 </body>
 </html>
